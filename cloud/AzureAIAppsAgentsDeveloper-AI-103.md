@@ -1,4 +1,10 @@
-# Azure AI Apps and Agents Developer Associate
+---
+title: Azure AI Apps and Agents Developer Associate (AI-103)
+date: 2026-10-07T00:00:00.000Z
+topic: Azure
+---
+
+# Azure AI Apps and Agents Developer Associate (AI-103)
 
 ## <span id="index"></span>Index
 * [Exam overview](#overview)
