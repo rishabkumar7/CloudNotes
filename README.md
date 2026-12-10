@@ -22,6 +22,7 @@ You can support me 👉 [![Buy me a coffee](https://img.shields.io/static/v1.svg
 - [AWS Solutions Architect Associate](/cloud/AWS-SAA.md)
 - [AWS Developer Associate](/cloud/AWS-CDA.md)
 - [AWS SysOps Associate](/cloud/AWS-SysOpsAssociate.md)
+- [AWS Certified Generative AI Developer - Professional (AIP-C01)](/cloud/AWS-AIP-C01.md)
 
 ## Azure Certfications
 - [Azure Fundamentals : AZ-900](/cloud/AzureFundamentals.md)
